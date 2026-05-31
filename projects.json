@@ -1,0 +1,27 @@
+[
+  {
+    "id": "announcer",
+    "name": "EfAum Announcer",
+    "port": 3000,
+    "path": "/Users/efaum/EfAumApplications/Efaum-Server",
+    "command": "npm start",
+    "icon": "🎙️"
+  },
+  {
+    "id": "supernumber",
+    "name": "Supernumber Website",
+    "port": 8000,
+    "path": "/Users/efaum/Sites/localhost/Supernumber",
+    "command": "php artisan serve",
+    "icon": "🌐"
+  },
+  {
+    "id": "codex-bot",
+    "name": "Telegram Codex Bot",
+    "port": null,
+    "scriptName": "telegram-codex-bot.mjs",
+    "path": "/Users/efaum/Sites/localhost/Supernumber",
+    "command": "npm run telegram:codex",
+    "icon": "🤖"
+  }
+]
